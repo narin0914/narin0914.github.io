@@ -3,74 +3,73 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>Narin Portfolio</title>
+<title>Narin</title>
 
 <style>
 
 body{
 margin:0;
 font-family:-apple-system,BlinkMacSystemFont,sans-serif;
-background:#f6f6f6;
+background:#f5f5f5;
 color:#111;
 }
 
-header{
-text-align:center;
-padding:80px 20px;
+nav{
 background:white;
+display:flex;
+justify-content:center;
+gap:40px;
+padding:18px;
+position:sticky;
+top:0;
+box-shadow:0 2px 6px rgba(0,0,0,0.05);
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-size:15px;
+}
+
+nav a:hover{
+color:black;
+font-weight:600;
+}
+
+section{
+max-width:800px;
+margin:auto;
+padding:80px 20px;
+text-align:center;
 }
 
 .profile{
-width:110px;
+width:130px;
+height:130px;
 border-radius:50%;
-margin-bottom:15px;
-}
-
-h1{
-margin:0;
-font-size:28px;
-}
-
-.subtitle{
-color:#666;
-margin-top:8px;
-}
-
-.container{
-max-width:900px;
-margin:auto;
-padding:40px 20px;
-}
-
-.section-title{
-font-size:20px;
+object-fit:cover;
 margin-bottom:20px;
 }
 
-.projects{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px;
+h1{
+margin:10px 0;
+font-size:28px;
+}
+
+h2{
+margin-bottom:20px;
 }
 
 .card{
 background:white;
-padding:20px;
+padding:30px;
 border-radius:14px;
 box-shadow:0 4px 10px rgba(0,0,0,0.05);
+line-height:1.6;
 }
 
-.card img{
-width:100%;
-border-radius:8px;
-margin-bottom:10px;
-}
-
-footer{
-text-align:center;
-padding:40px;
-color:#888;
-font-size:14px;
+.highlight{
+color:#666;
 }
 
 </style>
@@ -79,49 +78,62 @@ font-size:14px;
 
 <body>
 
-<header>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">자기소개</a>
+<a href="#personality">성격</a>
+<a href="#favorites">Favorites</a>
+</nav>
+
+<section id="home">
 
 <img src="profile.png" class="profile">
 
-<h1>Narin</h1>
+<h1>안녕하세요, 나린입니다.</h1>
 
-<div class="subtitle">
-Video Editing Portfolio
-</div>
+<p class="highlight">
+웹디자인과 영상 편집에 관심이 있는 학생입니다.
+</p>
 
-</header>
+</section>
 
-<div class="container">
+<section id="about">
 
-<div class="section-title">Projects</div>
-
-<div class="projects">
+<h2>자기소개</h2>
 
 <div class="card">
-<img src="thumb1.png">
-<b>Editing Project 1</b>
-<p>첫번째 영상 편집 작업</p>
+저는 깔끔하고 미니멀한 디자인을 좋아하고, 웹사이트나 영상 편집처럼
+디지털로 무언가를 만드는 것을 즐깁니다. 화려한 것보다는 정돈된
+스타일을 선호하고, 직접 만들어 보면서 배우는 것을 좋아합니다.
 </div>
+
+</section>
+
+<section id="personality">
+
+<h2>성격</h2>
 
 <div class="card">
-<img src="thumb2.png">
-<b>Editing Project 2</b>
-<p>두번째 영상 편집 작업</p>
+평소에는 차분한 편이지만 관심 있는 분야가 나오면 꽤 집중하는 편입니다.
+문제를 스스로 해결해 보는 것을 좋아하고, 현실적인 방법을 찾는 것을
+선호합니다. 친구들 사이에서는 공감도 하지만 생각을 정리해서 말하는
+편이라 가끔 T 같다는 이야기도 듣습니다.
 </div>
+
+</section>
+
+<section id="favorites">
+
+<h2>Favorites</h2>
 
 <div class="card">
-<img src="thumb3.png">
-<b>Editing Project 3</b>
-<p>세번째 영상 편집 작업</p>
+좋아하는 것들은 디자인, 편집, 그리고 새로운 것을 만들어 보는
+과정입니다. 특히 깔끔한 웹 디자인이나 미니멀 스타일을 보면
+아이디어를 얻는 경우가 많습니다. 요즘은 직접 웹사이트를
+만들어 보면서 조금씩 더 배우는 중입니다.
 </div>
 
-</div>
-
-</div>
-
-<footer>
-© 2026 Narin Portfolio
-</footer>
+</section>
 
 </body>
 </html>
